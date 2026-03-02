@@ -1,0 +1,17 @@
+{
+  "name": "cheese-backend",
+  "version": "1.0.0",
+  "description": "Stripe webhooks + API for Cheese pay-to-unblock",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "stripe": "^17.0.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.0"
+  }
+}
